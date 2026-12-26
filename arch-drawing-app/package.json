@@ -1,0 +1,15 @@
+{
+  "name": "arch-drawing-app",
+  "version": "2.2026.1",
+  "description": "건축도면 자동 생성기 v2 — 단일 HTML 앱 (의존성 없음)",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs",
+    "test": "npm run build && npm run check"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
